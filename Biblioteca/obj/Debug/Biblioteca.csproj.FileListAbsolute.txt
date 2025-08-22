@@ -1,0 +1,8 @@
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\bin\Debug\Biblioteca.exe.config
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\bin\Debug\Biblioteca.exe
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\bin\Debug\Biblioteca.pdb
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\obj\Debug\Biblioteca.csproj.AssemblyReference.cache
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\obj\Debug\Biblioteca.csproj.SuggestedBindingRedirects.cache
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\obj\Debug\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\obj\Debug\Biblioteca.exe
+C:\Users\caio.svieira2\source\repos\Biblioteca\Biblioteca\obj\Debug\Biblioteca.pdb
